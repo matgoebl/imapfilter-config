@@ -1,4 +1,4 @@
-FROM alpine:edge AS builder
+FROM alpine:edge
 RUN apk add --no-cache \
     --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing/ \
     imapfilter tini
