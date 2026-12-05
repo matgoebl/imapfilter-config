@@ -13,6 +13,9 @@ export NAME=$(IMAGE)
 export DOCKER_CONTEXT?=default
 export DOCKER_IMAGES?=.
 
+SHELL := /bin/bash
+.SHELLFLAGS := -o pipefail -c
+
 image-nocache:
 	make image DOCKERBUILDEXTRAARGS=--no-cache
 
